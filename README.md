@@ -1,0 +1,2 @@
+# GAMOR
+school-management-system
